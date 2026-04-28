@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">pract15_Hojaeva</string>
+    <string name="hello">Привет</string>
+    <string name="text">Наслаждайся отборочными.\nБудь внимателен.\nДелай хорошо.</string>
+    <string name="but1">Войти в аккаунт</string>
+    <string name="text2">Еще нет аккаунта? <b>Зарегистрируйтесь</b></string>
+    <string name="but2">Sign in</string>
+    <string name="but3">Профиль</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="reg">Register</string>
+    <string name="text3">С возвращением, Шаходат!</string>
+    <string name="text4">Каким ты себя ощущаешь сегодня?</string>
+    <string name="mood1">Спокойным</string>
+    <string name="text5">Заголовок блока</string>
+    <string name="text6">Кратенькое описание\nблока с двумя строчками</string>
+    <string name="but4">подбробнее</string>
+</resources>
